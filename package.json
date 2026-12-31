@@ -1,0 +1,38 @@
+{
+  "name": "tymeli",
+  "version": "1.0.0",
+  "description": "Personal task management app built with Vue 3, Vue Router and Vite",
+  "author": "ForestDeer",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^18.0.0 || ^20.0.0 || >=22.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "echarts": "^6.1.0",
+    "lucide-vue-next": "^1.0.0",
+    "vue": "^3.5.13",
+    "vue-echarts": "^8.3.2",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/eslint-config-prettier": "^10.2.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-vue": "^10.14.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
+    "vite": "^6.0.0"
+  }
+}

@@ -1,0 +1,4 @@
+# Local-only folders excluded from Vercel CLI uploads (CLI does not read .gitignore)
+misc/
+.vercel-tmp/
+docs/
